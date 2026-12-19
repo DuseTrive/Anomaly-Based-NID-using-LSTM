@@ -6,3 +6,4 @@ scikit-learn==1.10.0
 tensorflow==2.22.0
 keras==3.16.0
 matplotlib==3.11.2
+notebook==7.7.0
