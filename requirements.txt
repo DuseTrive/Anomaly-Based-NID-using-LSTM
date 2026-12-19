@@ -1,0 +1,8 @@
+# Libraries LSTM.ipynb imports. Tested for syntax only; the notebook was not re-run.
+# Needs Python 3.12 or newer (numpy 2.5 and scikit-learn 1.10 require it).
+pandas==3.1.2
+numpy==2.5.5
+scikit-learn==1.10.0
+tensorflow==2.22.0
+keras==3.16.0
+matplotlib==3.11.2
